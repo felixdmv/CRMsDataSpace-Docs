@@ -12,7 +12,7 @@ Repositorio dedicado a la documentación técnica y entregables de **Work Packag
 
 ## Contenido de Este Repositorio
 
-- `deliverables/D6.1 Fine-tuned large language models.docx`: Entregable oficial WP6 (54 páginas) con separación **Part I (Local Reference)** y **Part II (SATEC WARM Integration)**, diagramas de despliegue y comunicación (Figs. 2-8 y 2-9) y capturas reales del visor `visor-warm` (Figs. 2-10 a 2-14).
+- `deliverables/D6.1 Fine-tuned large language models.docx`: Entregable oficial WP6 finalizado (**63 páginas**, **22 tablas**, **19 figuras**, fecha de entrega prorrogada `31.12.2026`) con separación **Part I (Local Reference)** y **Part II (SATEC WARM Integration + Benchmark A100 v2 de 440 unidades NLU/DST/Robustez y 25 casos NLG)**, diagramas de despliegue y comunicación (Figs. 2-8 y 2-9), capturas reales del visor `visor-warm` (Figs. 2-10 a 2-14) y gráficas del benchmark HPC a 300 DPI (Figs. 3-2, 3-3, 4-1 y 5-1).
 - `deliverables/D6.1_text_extract.md`: Extracto completo en Markdown de `D6.1` para consulta rápida en terminal/clúster sin depender de Word.
 - `deliverables/CRMsDataSpace Deliverable template.docx`: Plantilla oficial RFCS del proyecto.
 - `ESTADO_SESION_INTEGRACION_WARM.md`: Estado técnico consolidado de la integración SATEC × UBU.
