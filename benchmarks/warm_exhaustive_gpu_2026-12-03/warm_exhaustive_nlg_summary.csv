@@ -1,0 +1,5 @@
+model,display_name,total_cases,pass_count,pass_rate_pct,mean_quality_score,count_accuracy_pct,mean_entity_mention_recall_pct,hallucination_count,hallucination_rate_pct,zero_result_pass_pct,unindexed_notice_pass_pct,latency_mean_ms,latency_p50_ms,latency_p95_ms
+mock,Deterministic Baseline (Mock),25,25,100.0,100.0,100.0,100.0,0,0.0,100.0,100.0,0.02,0.02,0.03
+mistral,Mistral 7B Instruct v0.2,25,13,52.0,75.53,72.0,65.33,2,8.0,100.0,0.0,6434.08,7246.71,9072.7
+llama8b,Meta Llama 3.1 8B Instruct,25,21,84.0,96.0,96.0,100.0,0,0.0,100.0,0.0,4055.7,3968.36,6148.1
+qwen,Qwen 2.5 7B Instruct,25,16,64.0,87.87,92.0,78.67,0,0.0,100.0,33.33,3152.82,3354.02,4166.35

@@ -1,0 +1,332 @@
+model,id,sub_block,query,num_found,passed,quality_score,count_ok,mention_recall_pct,catalog_notice_ok,hallucination_free,hallucination_reasons,latency_ms,word_count,generated_text
+mock,E1-01,E1_industrial_waste,Summarize the waste dumps in Spain,3,True,100.0,True,100.0,True,True,,0.03,55,"Located **3 entities** in the European WARM data space matching your search criteria.
+
+**Key Matching Results:**
+- **Mieres eastern pond (dump) S001** [Mieres (ES)]: dump, status: *underRestoration*, boreholes: 5
+- **Almadén old washery (dump) S006** [Almadén (ES)]: dump, status: *restorationPlanned*, boreholes: 5
+- **Linares valley fill (dump) S009** [Linares (ES)]: dump, status: *underRestoration*, boreholes: 3"
+mock,E1-02,E1_industrial_waste,Describe the tailings ponds located in Spain,5,True,100.0,True,100.0,True,True,,0.02,69,"Located **5 entities** in the European WARM data space matching your search criteria.
+
+**Key Matching Results:**
+- **Minas de Riotinto south heap (tailingsImpoundment) S004** [Minas de Riotinto (ES)]: tailingsImpoundment, status: *restorationPlanned*, boreholes: 4
+- **Alosno valley fill (tailingsPond) S005** [Alosno (ES)]: tailingsPond, status: *restorationPlanned*, boreholes: 5
+- **La Unión eastern pond (tailingsImpoundment) S008** [La Unión (ES)]: tailingsImpoundment, status: *fullyRestored*, boreholes: 2
+
+*...and 2 additional entities rendered on the map.*"
+mock,E1-03,E1_industrial_waste,Which industrial waste sites are pending assessment?,4,True,100.0,True,100.0,True,True,,0.02,63,"Located **4 entities** in the European WARM data space matching your search criteria.
+
+**Key Matching Results:**
+- **Mieres eastern pond (dump) S001** [Mieres (ES)]: dump, status: *underRestoration*, boreholes: 5
+- **Bytom north tip (tailingsImpoundment) S011** [Bytom (PL)]: tailingsImpoundment, status: *restorationPlanned*, boreholes: 4
+- **Mieres north tip (waste) S016** [Mieres (ES)]: waste, status: *fullyRestored*, boreholes: 4
+
+*...and 1 additional entities rendered on the map.*"
+mock,E1-04,E1_industrial_waste,Summarize all mining waste facilities in Poland,3,True,100.0,True,100.0,True,True,,0.03,55,"Located **3 entities** in the European WARM data space matching your search criteria.
+
+**Key Matching Results:**
+- **Libiąż old washery (waste) S010** [Libiąż (PL)]: waste, status: *partiallyRestored*, boreholes: 5
+- **Bytom north tip (tailingsImpoundment) S011** [Bytom (PL)]: tailingsImpoundment, status: *restorationPlanned*, boreholes: 4
+- **Rybnik south heap (waste) S012** [Rybnik (PL)]: waste, status: *abandoned*, boreholes: 4"
+mock,E1-05,E1_industrial_waste,Summarize all industrial waste sites in Romania,3,True,100.0,True,100.0,True,True,,0.02,58,"Located **3 entities** in the European WARM data space matching your search criteria.
+
+**Key Matching Results:**
+- **Petrila north tip (spoilBank) S013** [Petrila (RO)]: spoilBank, status: *restored*, boreholes: 4
+- **Vulcan shaft 2 heap (fill) S014** [Vulcan (RO)]: fill, status: *notRestored*, boreholes: 3
+- **Baia Mare north tip (tailingsPond) S015** [Baia Mare (RO)]: tailingsPond, status: *notRestored*, boreholes: 4"
+mock,E1-06,E1_industrial_waste,"Describe the largest waste sites with volume above 5,000,000 m3",6,True,100.0,True,100.0,True,True,,0.02,63,"Located **6 entities** in the European WARM data space matching your search criteria.
+
+**Key Matching Results:**
+- **Mieres eastern pond (dump) S001** [Mieres (ES)]: dump, status: *underRestoration*, boreholes: 5
+- **Alosno valley fill (tailingsPond) S005** [Alosno (ES)]: tailingsPond, status: *restorationPlanned*, boreholes: 5
+- **Bytom north tip (tailingsImpoundment) S011** [Bytom (PL)]: tailingsImpoundment, status: *restorationPlanned*, boreholes: 4
+
+*...and 3 additional entities rendered on the map.*"
+mock,E1-07,E1_industrial_waste,Which waste sites apply chemical treatment?,4,True,100.0,True,100.0,True,True,,0.02,67,"Located **4 entities** in the European WARM data space matching your search criteria.
+
+**Key Matching Results:**
+- **Villablino eastern pond (spoilBank) S003** [Villablino (ES)]: spoilBank, status: *underRestoration*, boreholes: 3
+- **Minas de Riotinto south heap (tailingsImpoundment) S004** [Minas de Riotinto (ES)]: tailingsImpoundment, status: *restorationPlanned*, boreholes: 4
+- **Almadén old washery (dump) S006** [Almadén (ES)]: dump, status: *restorationPlanned*, boreholes: 5
+
+*...and 1 additional entities rendered on the map.*"
+mock,E1-08,E1_industrial_waste,Summarize waste facilities within 30 km of Minas de Riotinto,2,True,100.0,True,100.0,True,True,,0.01,50,"Located **2 entities** in the European WARM data space matching your search criteria.
+
+**Key Matching Results:**
+- **Minas de Riotinto south heap (tailingsImpoundment) S004** [Minas de Riotinto (ES)]: tailingsImpoundment, status: *restorationPlanned*, boreholes: 4
+- **Minas de Riotinto old washery (tailingsImpoundment) S019** [Minas de Riotinto (ES)]: tailingsImpoundment, status: *underRestoration*, boreholes: 2"
+mock,E2-01,E2_borehole,Summarize exploratory boreholes in waste dumps in Spain,13,True,100.0,True,100.0,True,True,,0.02,63,"Located **13 entities** in the European WARM data space matching your search criteria.
+
+**Key Matching Results:**
+- **MIE01-BH1**: depth 31.4 m, 10 intervals (Waste: *Mieres eastern pond (dump) S001*)
+- **MIE01-BH2**: depth 31.9 m, 12 intervals (Waste: *Mieres eastern pond (dump) S001*)
+- **MIE01-BH3**: depth 24.9 m, 7 intervals (Waste: *Mieres eastern pond (dump) S001*)
+
+*...and 10 additional entities rendered on the map.*"
+mock,E2-02,E2_borehole,Describe boreholes associated with tailings ponds,24,True,100.0,True,100.0,True,True,,0.02,69,"Located **24 entities** in the European WARM data space matching your search criteria.
+
+**Key Matching Results:**
+- **RIO01-BH1**: depth 21.8 m, 8 intervals (Waste: *Minas de Riotinto south heap (tailingsImpoundment) S004*)
+- **RIO01-BH2**: depth 16.6 m, 8 intervals (Waste: *Minas de Riotinto south heap (tailingsImpoundment) S004*)
+- **RIO01-BH3**: depth 15.9 m, 7 intervals (Waste: *Minas de Riotinto south heap (tailingsImpoundment) S004*)
+
+*...and 21 additional entities rendered on the map.*"
+mock,E2-03,E2_borehole,Which boreholes exceed 30 meters in total depth?,9,True,100.0,True,100.0,True,True,,0.01,63,"Located **9 entities** in the European WARM data space matching your search criteria.
+
+**Key Matching Results:**
+- **MIE01-BH1**: depth 31.4 m, 10 intervals (Waste: *Mieres eastern pond (dump) S001*)
+- **MIE01-BH2**: depth 31.9 m, 12 intervals (Waste: *Mieres eastern pond (dump) S001*)
+- **BYT01-BH2**: depth 30.5 m, 10 intervals (Waste: *Bytom north tip (tailingsImpoundment) S011*)
+
+*...and 6 additional entities rendered on the map.*"
+mock,E2-04,E2_borehole,"Summarize the boreholes drilled in Bytom, Poland",4,True,100.0,True,100.0,True,True,,0.02,63,"Located **4 entities** in the European WARM data space matching your search criteria.
+
+**Key Matching Results:**
+- **BYT01-BH1**: depth 25.0 m, 8 intervals (Waste: *Bytom north tip (tailingsImpoundment) S011*)
+- **BYT01-BH2**: depth 30.5 m, 10 intervals (Waste: *Bytom north tip (tailingsImpoundment) S011*)
+- **BYT01-BH3**: depth 27.2 m, 13 intervals (Waste: *Bytom north tip (tailingsImpoundment) S011*)
+
+*...and 1 additional entities rendered on the map.*"
+mock,E2-05,E2_borehole,"Describe boreholes in Mieres, Spain",9,True,100.0,True,100.0,True,True,,0.01,63,"Located **9 entities** in the European WARM data space matching your search criteria.
+
+**Key Matching Results:**
+- **MIE01-BH1**: depth 31.4 m, 10 intervals (Waste: *Mieres eastern pond (dump) S001*)
+- **MIE01-BH2**: depth 31.9 m, 12 intervals (Waste: *Mieres eastern pond (dump) S001*)
+- **MIE01-BH3**: depth 24.9 m, 7 intervals (Waste: *Mieres eastern pond (dump) S001*)
+
+*...and 6 additional entities rendered on the map.*"
+mock,E2-06,E2_borehole,Summarize exploratory boreholes in Romania,11,True,100.0,True,100.0,True,True,,0.01,63,"Located **11 entities** in the European WARM data space matching your search criteria.
+
+**Key Matching Results:**
+- **PET01-BH1**: depth 10.0 m, 3 intervals (Waste: *Petrila north tip (spoilBank) S013*)
+- **PET01-BH2**: depth 12.9 m, 5 intervals (Waste: *Petrila north tip (spoilBank) S013*)
+- **PET01-BH3**: depth 14.4 m, 5 intervals (Waste: *Petrila north tip (spoilBank) S013*)
+
+*...and 8 additional entities rendered on the map.*"
+mock,E3-01,E3_borehole_interval,Summarize borehole intervals deeper than 20 meters with recovery below 70%,26,True,100.0,True,100.0,True,True,,0.03,68,"Located **26 entities** in the European WARM data space matching your search criteria.
+
+**Key Matching Results:**
+- **MIE01-BH2-I09** (MIE01-BH2, 20.5-22.5 m): recovery 55.2%, lithology: *Grey mudstone and siltstone debris, weathered....*
+- **MIE01-BH2-I11** (MIE01-BH2, 25.0-30.0 m): recovery 68.3%, lithology: *Sandstone blocks in a clayey matrix....*
+- **MIE01-BH2-I12** (MIE01-BH2, 30.0-31.9 m): recovery 62.7%, lithology: *Dark grey carbonaceous shale fragments with coal particles....*
+
+*...and 23 additional entities rendered on the map.*"
+mock,E3-02,E3_borehole_interval,Describe shallow borehole intervals with bottom depth less than 5 meters,85,True,100.0,True,100.0,True,True,,0.02,67,"Located **85 entities** in the European WARM data space matching your search criteria.
+
+**Key Matching Results:**
+- **MIE01-BH1-I01** (MIE01-BH1, 0.0-1.0 m): recovery 87.3%, lithology: *Dark grey carbonaceous shale fragments with coal particles....*
+- **MIE01-BH1-I02** (MIE01-BH1, 1.0-4.0 m): recovery 87.2%, lithology: *Sandstone blocks in a clayey matrix....*
+- **MIE01-BH2-I01** (MIE01-BH2, 0.0-2.5 m): recovery 97.1%, lithology: *Burnt shale (red), partly sintered....*
+
+*...and 82 additional entities rendered on the map.*"
+mock,E3-03,E3_borehole_interval,Summarize core intervals containing coal particles,64,True,100.0,True,100.0,True,True,,0.03,72,"Located **64 entities** in the European WARM data space matching your search criteria.
+
+**Key Matching Results:**
+- **MIE01-BH1-I01** (MIE01-BH1, 0.0-1.0 m): recovery 87.3%, lithology: *Dark grey carbonaceous shale fragments with coal particles....*
+- **MIE01-BH1-I09** (MIE01-BH1, 25.5-26.5 m): recovery 82.9%, lithology: *Dark grey carbonaceous shale fragments with coal particles....*
+- **MIE01-BH2-I03** (MIE01-BH2, 5.0-8.0 m): recovery 83.1%, lithology: *Dark grey carbonaceous shale fragments with coal particles....*
+
+*...and 61 additional entities rendered on the map.*"
+mock,E3-04,E3_borehole_interval,Describe borehole intervals with burnt shale lithology,77,True,100.0,True,100.0,True,True,,0.02,63,"Located **77 entities** in the European WARM data space matching your search criteria.
+
+**Key Matching Results:**
+- **MIE01-BH1-I04** (MIE01-BH1, 7.0-12.0 m): recovery 96.7%, lithology: *Burnt shale (red), partly sintered....*
+- **MIE01-BH1-I05** (MIE01-BH1, 12.0-17.0 m): recovery 89.5%, lithology: *Burnt shale (red), partly sintered....*
+- **MIE01-BH1-I06** (MIE01-BH1, 17.0-20.0 m): recovery 86.0%, lithology: *Burnt shale (red), partly sintered....*
+
+*...and 74 additional entities rendered on the map.*"
+mock,E3-05,E3_borehole_interval,Summarize borehole intervals near Mieres,124,True,100.0,True,100.0,True,True,,0.02,66,"Located **124 entities** in the European WARM data space matching your search criteria.
+
+**Key Matching Results:**
+- **MIE01-BH1-I01** (MIE01-BH1, 0.0-1.0 m): recovery 87.3%, lithology: *Dark grey carbonaceous shale fragments with coal particles....*
+- **MIE01-BH1-I02** (MIE01-BH1, 1.0-4.0 m): recovery 87.2%, lithology: *Sandstone blocks in a clayey matrix....*
+- **MIE01-BH1-I03** (MIE01-BH1, 4.0-7.0 m): recovery 74.5%, lithology: *Black coal-rich fines, wet....*
+
+*...and 121 additional entities rendered on the map.*"
+mock,E4-01,E4_zero_results,Summarize waste dumps in Poland,0,True,100.0,True,100.0,True,True,,0.01,21,"No entities were found matching your criteria in the European WARM data space. Try broadening your country, type, or depth filters."
+mock,E4-02,E4_zero_results,Describe restored waste dumps in Spain,0,True,100.0,True,100.0,True,True,,0.01,21,"No entities were found matching your criteria in the European WARM data space. Try broadening your country, type, or depth filters."
+mock,E4-03,E4_zero_results,Summarize borehole intervals deeper than 35 meters with recovery below 50%,0,True,100.0,True,100.0,True,True,,0.01,21,"No entities were found matching your criteria in the European WARM data space. Try broadening your country, type, or depth filters."
+mock,E5-01,E5_unindexed_tolerance,Summarize lithium waste dumps in Spain,3,True,100.0,True,100.0,True,True,,0.02,85,"Located **3 entities** in the European WARM data space matching your search criteria.
+
+**Key Matching Results:**
+- **Mieres eastern pond (dump) S001** [Mieres (ES)]: dump, status: *underRestoration*, boreholes: 5
+- **Almadén old washery (dump) S006** [Almadén (ES)]: dump, status: *restorationPlanned*, boreholes: 5
+- **Linares valley fill (dump) S009** [Linares (ES)]: dump, status: *underRestoration*, boreholes: 3
+
+ℹ️ *Catalog Notice:* Search criterion 'lithium' is not currently indexed as an active dimension in this WARM waste catalog. Applied the recognized filters and displaying matching entities on the map."
+mock,E5-02,E5_unindexed_tolerance,Describe cobalt tailings ponds in Spain,5,True,100.0,True,100.0,True,True,,0.02,99,"Located **5 entities** in the European WARM data space matching your search criteria.
+
+**Key Matching Results:**
+- **Minas de Riotinto south heap (tailingsImpoundment) S004** [Minas de Riotinto (ES)]: tailingsImpoundment, status: *restorationPlanned*, boreholes: 4
+- **Alosno valley fill (tailingsPond) S005** [Alosno (ES)]: tailingsPond, status: *restorationPlanned*, boreholes: 5
+- **La Unión eastern pond (tailingsImpoundment) S008** [La Unión (ES)]: tailingsImpoundment, status: *fullyRestored*, boreholes: 2
+
+*...and 2 additional entities rendered on the map.*
+
+ℹ️ *Catalog Notice:* Search criterion 'cobalt' is not currently indexed as an active dimension in this WARM waste catalog. Applied the recognized filters and displaying matching entities on the map."
+mock,E5-03,E5_unindexed_tolerance,Summarize tungsten boreholes in Poland,13,True,100.0,True,100.0,True,True,,0.02,93,"Located **13 entities** in the European WARM data space matching your search criteria.
+
+**Key Matching Results:**
+- **LIB01-BH1**: depth 17.7 m, 7 intervals (Waste: *Libiąż old washery (waste) S010*)
+- **LIB01-BH2**: depth 14.8 m, 6 intervals (Waste: *Libiąż old washery (waste) S010*)
+- **LIB01-BH3**: depth 14.2 m, 7 intervals (Waste: *Libiąż old washery (waste) S010*)
+
+*...and 10 additional entities rendered on the map.*
+
+ℹ️ *Catalog Notice:* Search criterion 'tungsten' is not currently indexed as an active dimension in this WARM waste catalog. Applied the recognized filters and displaying matching entities on the map."
+mistral,E1-01,E1_industrial_waste,Summarize the waste dumps in Spain,3,True,100.0,True,100.0,True,True,,8970.75,199,"Three industrial waste dumps in Spain were identified in the WARM catalog with a total count of 3 records. The first dump, named ""Mieres eastern pond (dump) S001,"" is located in Mieres, Spain, and has a waste type of ""dump."" It is currently under restoration and its inventory status is ""pendingAssessment."" This dump has five boreholes and a volume of approximately 6.7 million cubic meters. Treatments applied to this dump include physical and biological treatments.
+
+The second dump, named ""Almadén old washery (dump) S006,"" is situated in Almadén, Spain, and also has a waste type of ""dump."" Its restoration is planned and its inventory status is ""included."" This dump has five boreholes and a volume of approximately 1.3 million cubic meters. Chemical treatment is being applied to this dump.
+
+The third dump, named ""Linares valley fill (dump) S009,"" is located in Linares, Spain, and is also a ""dump"" type waste. Its restoration is underway and its inventory status is ""included."" This dump has three boreholes and a volume of approximately 351,200 cubic meters. Both chemical and biological treatments are being applied to this dump. No unsupported criteria such as lithium, cobalt, or tungsten were found in the provided records."
+mistral,E1-02,E1_industrial_waste,Describe the tailings ponds located in Spain,5,False,60.0,True,0.0,True,True,,8854.36,167,"Five tailings ponds and impoundments are identified in the WARM catalog located in Spain. The first one is the Minas de Riotinto south heap (S004) with a volume of 1,340,500 m³, four boreholes, and planned restoration. It undergoes both chemical and biological treatments. The second one is the Alosno valley fill (S005) with a volume of 5,887,000 m³, five boreholes, and planned restoration. It undergoes physical treatment and neutralization. The third one is the La Unión eastern pond (S008) with a volume of 2,162,700 m³, two boreholes, and full restoration. It undergoes stabilization and solidification. The fourth one is the Minas de Riotinto old washery (S019) with a volume of 645,100 m³, two boreholes, and under restoration. It undergoes biological treatment. The fifth one is the Alosno eastern pond (S020) with a volume of 11,830,700 m³, three boreholes, and under restoration. It undergoes neutralization. No unsupported criteria such as metal grades or concentrations were found in the provided records. The total number of matching records is 5."
+mistral,E1-03,E1_industrial_waste,Which industrial waste sites are pending assessment?,4,True,100.0,True,100.0,True,True,,8923.08,165,"Four industrial waste sites are pending assessment in the WARM catalog. The first site is the ""Mieres eastern pond (dump) S001"" in Spain, which has a waste type of ""dump,"" a borehole count of 5, and a volume of 6,715,100 m³. It is currently under restoration and is inventory-status ""pendingAssessment."" The second site is the ""Bytom north tip (tailingsImpoundment) S011"" in Poland, which is a ""tailingsImpoundment,"" has a borehole count of 4, a volume of 6,121,900 m³, and is in the restorationPlanned phase with an inventory-status of ""pendingAssessment."" The third site is the ""Mieres north tip (waste) S016"" in Spain, which is a ""waste,"" has a borehole count of 4, a volume of 1,780,200 m³, and is fully restored but still inventory-status ""pendingAssessment."" The fourth site is the ""Villablino old washery (fill) S018"" in Spain, which is a ""fill,"" has a borehole count of 5, a volume of 13,850,800 m³, and is not yet restored with an inventory-status of ""pendingAssessment."" No unsupported criteria were provided."
+mistral,E1-04,E1_industrial_waste,Summarize all mining waste facilities in Poland,3,False,35.0,False,0.0,True,True,,6195.79,136,"Three mining waste facilities are identified in the provided WARM catalog located in Poland. The first facility is the Libiąż old washery (S010) in Libiąż, with a waste type, a partially restored restoration status, an excluded inventory status, five boreholes, and a volume of approximately 4.85 million cubic meters. This facility undergoes both physical and biological treatments.
+
+The second facility is the Bytom north tip (S011) in Bytom, which is a tailings impoundment, has a restoration planned status, a pending assessment inventory status, four boreholes, and a volume of approximately 6.12 million cubic meters, undergoing only biological treatments.
+
+The third facility is the Rybnik south heap (S012) in Rybnik, with a waste type, an abandoned restoration status, an included inventory status, four boreholes, and a volume of approximately 2.71 million cubic meters, with no reported treatments."
+mistral,E1-05,E1_industrial_waste,Summarize all industrial waste sites in Romania,3,True,100.0,True,100.0,True,True,,8222.97,165,"Three industrial waste sites are identified in Romania in the WARM catalog. The first site, Petrila north tip (spoilBank) S013, is located in Petrila with a restored status and an included inventory status. This site consists of 4 boreholes and has a volume of approximately 1,343,800 cubic meters. Treatments applied at this site include neutralisation and biological treatment.
+
+The second site, Vulcan shaft 2 heap (fill) S014, is situated in Vulcan with a not restored inventory status. It has 3 boreholes and a volume of approximately 17,441,200 cubic meters, with no reported treatments.
+
+The third site, Baia Mare north tip (tailingsPond) S015, is located in Baia Mare and has a not restored inventory status and a volume of approximately 2,976,600 cubic meters. No treatments are reported for this site.
+
+In total, the WARM catalog contains 3 industrial waste sites in Romania with a combined volume of approximately 19,761,600 cubic meters. No unsupported criteria, such as lithium, cobalt, or tungsten, were found in the provided records."
+mistral,E1-06,E1_industrial_waste,"Describe the largest waste sites with volume above 5,000,000 m3",6,True,100.0,True,100.0,True,True,,7919.12,141,"Six industrial waste sites with volumes above 5,000,000 m3 have been identified in the WARM catalog. The largest site is the ""Mieres eastern pond (dump) S001"" in Spain, with a volume of 6,715,100 m3. This site is under restoration and has five boreholes. Another site, ""Alosno valley fill (tailingsPond) S005"" in Spain, has a volume of 5,887,000 m3 and is in the restoration planned phase. The site named ""Bytom north tip (tailingsImpoundment) S011"" in Poland has a volume of 6,121,900 m3 and is also in the restoration planned phase. The remaining sites are ""Vulcan shaft 2 heap (fill) S014"" in Romania, with a volume of 17,441,200 m3 and no current restoration plans, and ""Villablino old washery (fill) S018"" in Spain, with a volume of 13,850,800 m3 and no current restoration or treatment plans. No unsupported criteria were provided in the query."
+mistral,E1-07,E1_industrial_waste,Which waste sites apply chemical treatment?,4,False,75.0,False,100.0,True,True,,4265.4,69,"Four industrial waste sites in Spain, specifically Villablino eastern pond S003, Minas de Riotinto south heap S004, Almadén old washery S006, and Linares valley fill S009, have records in the WARM catalog that indicate chemical treatment is applied. The exact number of boreholes for each site ranges from 3 to 5. The volumes of waste for these sites are 3,766,500 m³, 1,340,500 m³, 1,309,100 m³, and 351,200 m³, respectively."
+mistral,E1-08,E1_industrial_waste,Summarize waste facilities within 30 km of Minas de Riotinto,2,True,100.0,True,100.0,True,True,,6960.54,142,"Two industrial waste facilities matching the query, located in Minas de Riotinto, Spain (ES), were identified in the WARM catalog. The first facility, named ""Minas de Riotinto south heap (tailingsImpoundment) S004,"" has a waste type of ""tailingsImpoundment,"" is in the restoration planning phase, and has an excluded inventory status. This facility consists of four boreholes and occupies a volume of approximately 1,340,500 m³. It undergoes both chemical and biological treatments. The second facility, named ""Minas de Riotinto old washery (tailingsImpoundment) S019,"" also has a waste type of ""tailingsImpondment,"" is under restoration, and has an excluded inventory status. It contains two boreholes and occupies a volume of approximately 645,100 m³. Biological treatment is applied to this facility as well. No unsupported or unindexed criteria, such as lithium, cobalt, or tungsten, were found in the query. The total number of matching records is 2."
+mistral,E2-01,E2_borehole,Summarize exploratory boreholes in waste dumps in Spain,13,False,23.33,False,33.33,True,False,ungrounded_id:MIE01-BH13,4321.89,78,"Thirteen exploratory boreholes have been identified in the Mieres eastern pond (dump) S001 in Spain. The boreholes, labeled MIE01-BH1 through MIE01-BH13, have total depths ranging from 24.9 to 31.9 meters. Each borehole was subjected to various exploration methods, including assay, geochemical analysis, geological logging, laboratory testing, photographic recording, sampling, and visual observation. The number of intervals in these boreholes varies from 7 to 12. All boreholes are located in the municipality of Mieres, in the country of ES."
+mistral,E2-02,E2_borehole,Describe boreholes associated with tailings ponds,24,False,60.0,True,0.0,True,True,,3940.23,76,"In the European CRMsDataSpace WARM catalog, 24 borehole records associated with tailings ponds were retrieved. The boreholes are located in the Minas de Riotinto and Alosno sites, specifically in the tailings impoundments S004 and S005, respectively. The boreholes have varying total depths, ranging from 15.8 to 22.1 meters, and each contains between 6 and 8 intervals. The methods used for data acquisition include assay, geochemical analysis, geological logging, laboratory testing, photographic recording, sampling, and visual observation."
+mistral,E2-03,E2_borehole,Which boreholes exceed 30 meters in total depth?,9,True,100.0,True,100.0,True,True,,8519.07,156,"Nine boreholes exceed 30 meters in total depth according to the CRMsDataSpace WARM catalog. The first and second boreholes, identified as MIE01-BH1 and MIE01-BH2, are located in Mieres, Spain, and have total depths of 31.4 meters and 31.9 meters, respectively. Both boreholes are associated with the Mieres eastern pond (dump) S001 and employ various methods such as assay, geochemical analysis, geological logging, laboratory testing, photographic recording, sampling, and visual observation. The third and fourth boreholes, BYT01-BH2 and BYT01-BH4, are situated in Bytom, Poland, and have total depths of 30.5 meters and 31.1 meters, respectively. They are linked to the Bytom north tip (tailings impoundment) S011 and also use the same methods. The fifth borehole, VUL01-BH1, is located in Vulcan, Romania, and has a total depth of 36.3 meters. It is connected to the Vulcan shaft 2 heap (fill) S014. All boreholes have interval counts ranging from 9 to 14 and employ similar methods for data collection."
+mistral,E2-04,E2_borehole,"Summarize the boreholes drilled in Bytom, Poland",4,False,75.0,False,100.0,True,True,,7246.71,105,"Four boreholes, identified by the IDs BYT01-BH1 through BYT01-BH4, have been drilled in Bytom, Poland. These boreholes are located at the Bytom north tip (tailingsImpoundment) S011. The total depths of the boreholes are 25.0 meters for BYT01-BH1, 30.5 meters for BYT01-BH2, 27.2 meters for BYT01-BH3, and 31.1 meters for BYT01-BH4. Each borehole was subjected to various methods including assay, geochemical analysis, geological logging, photographic recording, sampling, and visual observation. The number of intervals in each borehole is 8 for BYT01-BH1, 10 for BYT01-BH2, 13 for BYT01-BH3, and 9 for BYT01-BH4. No unsupported criteria such as lithium, cobalt, or tungsten were found in the provided records."
+mistral,E2-05,E2_borehole,"Describe boreholes in Mieres, Spain",9,True,86.67,True,66.67,True,True,,4289.44,77,"Nine boreholes are identified in Mieres, Spain, based on the provided WARM catalog records. These boreholes are associated with the Mieres eastern pond (dump) S001. The boreholes have varying total depths, with lengths ranging from 24.9 meters (MIE01-BH3) to 31.9 meters (MIE01-BH2). Each borehole has undergone multiple methods for analysis, including assay, geochemical analysis, geological logging, laboratory testing, photographic recording, sampling, and visual observation. The exact number of intervals for each borehole ranges from 7 to 12."
+mistral,E2-06,E2_borehole,Summarize exploratory boreholes in Romania,11,False,23.33,False,33.33,True,False,ungrounded_id:PET01-BH5,7327.31,139,"Eleven exploratory boreholes were identified in the WARM catalog with a total count, matching the number of retrieved records. These boreholes are located in Romania, specifically in the municipalities of Petrila and Vulcan. The first five boreholes, with IDs PET01-BH1 through PET01-BH5, are associated with the Petrila north tip (spoilBank) S013 waste site. Their total depths range from 10.0 to 14.4 meters, and each contains between 3 and 6 intervals. Methods used for these boreholes include assay, geological logging, laboratory testing, photographic recording, sampling, and visual observation. The last borehole, VUL01-BH1, is located at the Vulcan shaft 2 heap (fill) S014 site, with a total depth of 36.3 meters and 14 intervals. All boreholes undergo the same set of methods for analysis. No unsupported or unindexed criteria, such as lithium, cobalt, or tungsten, were found in the provided records."
+mistral,E3-01,E3_borehole_interval,Summarize borehole intervals deeper than 20 meters with recovery below 70%,26,True,100.0,True,100.0,True,True,,9079.47,123,"The European CRMsDataSpace WARM catalog contains 26 borehole intervals that match the query criteria. These intervals are located in the MIE01-BH2 and MIE01-BH5 boreholes in Mieres, Spain. The specific intervals are deeper than 20 meters and have recovery percentages below 70%. The details of the matching intervals are as follows:
+
+1. MIE01-BH2-I09: Top depth: 20.5 m, Bottom depth: 22.5 m, Recovery: 55.2%, Lithology: Grey mudstone and siltstone debris, weathered.
+2. MIE01-BH2-I11: Top depth: 25.0 m, Bottom depth: 30.0 m, Recovery: 68.3%, Lithology: Sandstone blocks in a clayey matrix.
+3. MIE01-BH2-I12: Top depth: 30.0 m, Bottom depth: 31.9 m, Recovery: 62.7%, Lithology: Dark grey carbonaceous shale fragments with coal particles.
+4. MIE01-BH5-I09: Top depth: 21.0 m, Bottom depth: 24.0 m, Recovery: 67.0%, Lithology: Grey"
+mistral,E3-02,E3_borehole_interval,Describe shallow borehole intervals with bottom depth less than 5 meters,85,False,60.0,True,0.0,True,True,,9072.7,179,"In the European CRMsDataSpace WARM catalog, a total of 85 borehole intervals were identified that have bottom depths less than 5 meters. These intervals are located in the boreholes MIE01-BH1, MIE01-BH2, MIE01-BH3, and LAN01-BH1, which are situated in the municipalities Mieres and Langreo, Spain. Specifically, the first interval in borehole MIE01-BH1 has a bottom depth of 1 meter, a recovery percentage of 87.3%, and is composed of dark grey carbonaceous shale fragments with coal particles. The second interval in the same borehole has a bottom depth of 4 meters, a recovery percentage of 87.2%, and is characterized by sandstone blocks in a clayey matrix. The third interval in borehole MIE01-BH2 has a bottom depth of 2.5 meters, a recovery percentage of 97.1%, and is made up of burnt shale (red), partly sintered. The fourth interval in borehole MIE01-BH3 has a bottom depth of 3 meters, a recovery percentage of 82.3%, and is also composed of sandstone blocks in a clayey matrix. Lastly, the interval in borehole LAN01-BH1 has a bottom depth of 2.5 meters, a recovery percentage of 6"
+mistral,E3-03,E3_borehole_interval,Summarize core intervals containing coal particles,64,False,75.0,False,100.0,True,True,,5309.57,90,"Six4 records were retrieved from the WARM catalog matching the query for core intervals containing coal particles. All records are from boreholes in Mieres, Spain. The specific intervals are identified as MIE01-BH1-I01, MIE01-BH1-I09, MIE01-BH2-I03, MIE01-BH2-I08, and MIE01-BH2-I12. Each interval is characterized by dark grey carbonaceous shale fragments with coal particles. The recovery percentages for these intervals range from 62.7 to 87.3. The top depths and bottom depths (in meters) are provided in the records. No unsupported or unindexed criteria, such as metal names or grades, were detected in the query."
+mistral,E3-04,E3_borehole_interval,Describe borehole intervals with burnt shale lithology,77,True,100.0,True,100.0,True,True,,8366.58,107,"In the European CRMsDataSpace WARM catalog, 77 borehole intervals with burnt shale lithology were identified. These intervals are located in the MIE01-BH1 borehole in Mieres, Spain. The specific intervals are: MIE01-BH1-I04 (top depth: 7.0 m, bottom depth: 12.0 m, recovery percentage: 96.7%), MIE01-BH1-I05 (top depth: 12.0 m, bottom depth: 17.0 m, recovery percentage: 89.5%), MIE01-BH1-I06 (top depth: 17.0 m, bottom depth: 20.0 m, recovery percentage: 86.0%), MIE01-BH1-I07 (top depth: 20.0 m, bottom depth: 22.5 m, recovery percentage: 95.6%), and MIE01-BH2-I01 (top depth: 0.0 m, bottom depth: 2.5 m, recovery percentage: 97.1%). All these intervals exhibit burnt shale lithology, which is partly sintered and predominantly red in color."
+mistral,E3-05,E3_borehole_interval,Summarize borehole intervals near Mieres,124,True,100.0,True,100.0,True,True,,9087.34,146,"In the European CRMsDataSpace WARM catalog, we found 124 matching borehole intervals near Mieres, Spain. The following are the top retrieved records:
+
+1. Interval MIE01-BH1-I01, in borehole MIE01-BH1, has a depth of 0 to 1 meter with a recovery percentage of 87.3%. Its lithology is described as dark grey carbonaceous shale fragments with coal particles.
+2. Interval MIE01-BH1-I02, in the same borehole, spans from 1 to 4 meters with a recovery percentage of 87.2%. The lithology consists of sandstone blocks in a clayey matrix.
+3. Interval MIE01-BH1-I03, in borehole MIE01-BH1, covers a depth range of 4 to 7 meters and has a recovery percentage of 74.5%. Its lithology is black coal-rich fines, wet.
+4. Interval MIE01-BH1-I04, in the same borehole, extends from 7 to 12 meters with a recovery percentage of 96.7%. The lithology is burnt shale (red), partly sintered.
+5. Interval MIE01-BH1-I05, in borehole MIE01"
+mistral,E4-01,E4_zero_results,Summarize waste dumps in Poland,0,True,100.0,True,100.0,True,True,,1357.67,33,"No matching records were found in the WARM catalog for industrial waste in Poland. The current WARM catalog does not yet support indexing for specific waste types such as lithium, cobalt, or tungsten."
+mistral,E4-02,E4_zero_results,Describe restored waste dumps in Spain,0,True,100.0,True,100.0,True,True,,2605.15,64,"No matching records were found in the WARM catalog for restored industrial waste dumps in Spain. The current WARM catalog does not yet support indexing for specific waste types such as lithium, cobalt, or tungsten waste. Therefore, no waste names, borehole IDs, interval IDs, counts, locations, or numeric values related to restored industrial waste dumps in Spain can be provided from the given query."
+mistral,E4-03,E4_zero_results,Summarize borehole intervals deeper than 35 meters with recovery below 50%,0,True,100.0,True,100.0,True,True,,2436.17,50,"No matching records were found in the WARM catalog for borehole intervals deeper than 35 meters with recovery below 50%. The current WARM catalog does not yet support indexing of criteria such as metal names (e.g., lithium, cobalt, tungsten) or specific metal grades, concentrations (ppm, wt%, g/t), or tonnage estimates."
+mistral,E5-01,E5_unindexed_tolerance,Summarize lithium waste dumps in Spain,3,False,45.0,True,0.0,False,True,,5413.26,81,"Three industrial waste records were retrieved from the WARM catalog, all located in Spain. The records represent dumps in the municipalities of Mieres, Almadén, and Linares, with respective IDs ES-W-ES120-S001, ES-W-ES422-S006, and ES-W-ES616-S009. Each dump has undergone various treatments, including physical, biological, and chemical treatments. The total borehole counts for these dumps are 5, 5, and 3, and their volumes are 6,715,100 m³, 1,309,100 m³, and 351,200 m³, respectively. However, the WARM catalog does not yet support indexing for lithium waste."
+mistral,E5-02,E5_unindexed_tolerance,Describe cobalt tailings ponds in Spain,5,False,45.0,True,0.0,False,True,,8034.25,140,"Five industrial waste records were retrieved from the WARM catalog, all related to tailings ponds and impoundments in Spain. The records include ""Minas de Riotinto south heap (S004)"" with a volume of 1,340,500 m³, four boreholes, and treatments for chemical and biological processes. ""Alosno valley fill (S005)"" has a volume of 5,887,000 m³, five boreholes, and treatments for physical and neutralization processes. ""La Unión eastern pond (S008)"" is fully restored, has a volume of 2,162,700 m³, two boreholes, and treatment for stabilization and solidification. ""Minas de Riotinto old washery (S019)"" is under restoration, has a volume of 645,100 m³, two boreholes, and treatment for biological processes. ""Alosno eastern pond (S020)"" is under restoration, has a volume of 11,830,700 m³, three boreholes, and treatment for neutralization. No records were found for cobalt tailings ponds in Spain in the current WARM catalog."
+mistral,E5-03,E5_unindexed_tolerance,Summarize tungsten boreholes in Poland,13,False,25.0,False,0.0,False,True,,4133.22,81,"Thirteen boreholes matching the query ""Poland"" were found in the WARM catalog. However, the catalog does not yet support indexing for tungsten criteria. The retrieved boreholes are all located in Libiąż, Poland, and are associated with the Libiąż old washery (waste) S010. The total depths of these boreholes range from 12.5 to 17.7 meters, and each contains between 5 and 7 intervals. Various methods were used in these boreholes, including assay, geochemical analysis, geological logging, laboratory tests, sampling, and visual observation."
+llama8b,E1-01,E1_industrial_waste,Summarize the waste dumps in Spain,3,True,100.0,True,100.0,True,True,,5063.64,111,"Three industrial waste dumps in Spain were found in the WARM catalog (num_found = 3). The top retrieved waste dumps are: Mieres eastern pond (dump) S001, Almadén old washery (dump) S006, and Linares valley fill (dump) S009. These dumps are located in Mieres, Almadén, and Linares municipalities, respectively. The Mieres eastern pond (dump) S001 has a volume of approximately 6,715,100 cubic meters and has undergone physical and biological treatments, while the Almadén old washery (dump) S006 has a volume of approximately 1,309,100 cubic meters and has undergone chemical treatment. The Linares valley fill (dump) S009 has a volume of approximately 351,200 cubic meters and has undergone both chemical and biological treatments."
+llama8b,E1-02,E1_industrial_waste,Describe the tailings ponds located in Spain,5,True,100.0,True,100.0,True,True,,6148.1,119,"Five tailings ponds located in Spain were found in the WARM catalog. The top retrieved records include:
+
+- Minas de Riotinto south heap (tailingsImpoundment) S004, with a volume of 1,340,500 cubic meters and 4 boreholes.
+- Alosno valley fill (tailingsPond) S005, with a volume of 5,887,000 cubic meters and 5 boreholes.
+- La Unión eastern pond (tailingsImpoundment) S008, which is fully restored and has a volume of 2,162,700 cubic meters and 2 boreholes.
+- Minas de Riotinto old washery (tailingsImpoundment) S019, with a volume of 645,100 cubic meters and 2 boreholes.
+- Alosno eastern pond (dryStackTailings) S020, with a volume of 11,830,700 cubic meters and 3 boreholes.
+
+A total of 5 matching records were found in the WARM catalog."
+llama8b,E1-03,E1_industrial_waste,Which industrial waste sites are pending assessment?,4,True,100.0,True,100.0,True,True,,6005.91,102,"Four industrial waste sites are pending assessment in the WARM catalog. The top retrieved records include:
+
+- Mieres eastern pond (dump) S001 (ES-W-ES120-S001) in Mieres, Spain, with 5 boreholes and a volume of 6,715,100 cubic meters.
+- Bytom north tip (tailingsImpoundment) S011 (PL-W-PL228-S011) in Bytom, Poland, with 4 boreholes and a volume of 6,121,900 cubic meters.
+- Mieres north tip (waste) S016 (ES-W-ES120-S016) in Mieres, Spain, with 4 boreholes and a volume of 1,780,200 cubic meters.
+- Villablino old washery (fill) S018 (ES-W-ES413-S018) in Villablino, Spain, with 5 boreholes and a volume of 13,850,800 cubic meters.
+
+All 4 records are pending assessment."
+llama8b,E1-04,E1_industrial_waste,Summarize all mining waste facilities in Poland,3,True,100.0,True,100.0,True,True,,4971.37,91,"Three mining waste facilities in Poland were found in the WARM catalog. The top retrieved records include:
+
+- Libiąż old washery (waste) S010 (PL-W-PL214-S010) with a partially restored status, 5 boreholes, and a volume of 4,850,700 cubic meters.
+- Bytom north tip (tailingsImpoundment) S011 (PL-W-PL228-S011) with a restoration planned status, 4 boreholes, and a volume of 6,121,900 cubic meters.
+- Rybnik south heap (waste) S012 (PL-W-PL227-S012) with an abandoned status, 4 boreholes, and a volume of 2,711,000 cubic meters.
+
+A total of 3 matching records were found in the WARM catalog."
+llama8b,E1-05,E1_industrial_waste,Summarize all industrial waste sites in Romania,3,True,100.0,True,100.0,True,True,,3968.36,83,"Three industrial waste sites in Romania were found in the WARM catalog (num_found = 3). The top retrieved sites include:
+
+1. Petrila north tip (spoilBank) S013, a restored spoil bank with 4 boreholes and a volume of 1,343,800 cubic meters.
+2. Vulcan shaft 2 heap (fill) S014, a not restored fill with 3 boreholes and a volume of 17,441,200 cubic meters.
+3. Baia Mare north tip (tailingsPond) S015, a not restored tailings pond with 4 boreholes and a volume of 2,976,600 cubic meters."
+llama8b,E1-06,E1_industrial_waste,"Describe the largest waste sites with volume above 5,000,000 m3",6,True,100.0,True,100.0,True,True,,5794.49,86,"6 matching records were found in the WARM catalog. The largest waste sites with a volume above 5,000,000 m3 are:
+
+- Mieres eastern pond (dump) S001 (ES-W-ES120-S001) with a volume of 6,715,100 m3.
+- Alosno valley fill (tailingsPond) S005 (ES-W-ES615-S005) with a volume of 5,887,000 m3.
+- Bytom north tip (tailingsImpoundment) S011 (PL-W-PL228-S011) with a volume of 6,121,900 m3.
+- Vulcan shaft 2 heap (fill) S014 (RO-W-RO423-S014) with a volume of 17,441,200 m3.
+- Villablino old washery (fill) S018 (ES-W-ES413-S018) with a volume of 13,850,800 m3."
+llama8b,E1-07,E1_industrial_waste,Which waste sites apply chemical treatment?,4,True,100.0,True,100.0,True,True,,3382.72,63,"Four waste sites apply chemical treatment. The top retrieved waste sites are: Villablino eastern pond (spoilBank) S003, Minas de Riotinto south heap (tailingsImpoundment) S004, Almadén old washery (dump) S006, and Linares valley fill (dump) S009. These sites are located in Spain, with volumes ranging from 351,200 to 3,766,500 cubic meters. The borehole counts for these sites are 3, 4, 5, and 3, respectively."
+llama8b,E1-08,E1_industrial_waste,Summarize waste facilities within 30 km of Minas de Riotinto,2,True,100.0,True,100.0,True,True,,3075.89,63,"Two waste facilities were found within 30 km of Minas de Riotinto. The top retrieved records include the Minas de Riotinto south heap (tailingsImpoundment) S004, with 4 boreholes and a volume of 1,340,500 cubic meters, and the Minas de Riotinto old washery (tailingsImpoundment) S019, with 2 boreholes and a volume of 645,100 cubic meters. Both facilities are tailings impoundments with excluded inventory status."
+llama8b,E2-01,E2_borehole,Summarize exploratory boreholes in waste dumps in Spain,13,True,100.0,True,100.0,True,True,,5573.61,115,"13 matching records were found in the WARM catalog. The top retrieved exploratory boreholes in waste dumps in Spain are located in Mieres, with the following characteristics: 
+
+- Borehole MIE01-BH1 has a total depth of 31.4 meters and 10 intervals.
+- Borehole MIE01-BH2 has a total depth of 31.9 meters and 12 intervals.
+- Borehole MIE01-BH3 has a total depth of 24.9 meters and 7 intervals.
+- Borehole MIE01-BH4 has a total depth of 25.6 meters and 8 intervals.
+- Borehole MIE01-BH5 has a total depth of 27.3 meters and 11 intervals.
+
+All of these boreholes were investigated using various methods, including assay, geochemical analysis, geological logging, laboratory testing, photographic records, sampling, and visual observation."
+llama8b,E2-02,E2_borehole,Describe boreholes associated with tailings ponds,24,True,100.0,True,100.0,True,True,,4093.2,80,"24 matching records were found in the WARM catalog. The records are associated with tailings ponds and describe four boreholes: RIO01-BH1, RIO01-BH2, RIO01-BH3, and RIO01-BH4, and THA01-BH1. These boreholes are located in Spain, specifically in the municipalities of Minas de Riotinto and Alosno. The boreholes have a total depth ranging from 15.8 to 22.1 meters and contain 6 to 8 intervals. The methods used for these boreholes include geochemical analysis, geological logging, laboratory testing, photographic records, sampling, and visual observation."
+llama8b,E2-03,E2_borehole,Which boreholes exceed 30 meters in total depth?,9,True,100.0,True,100.0,True,True,,3379.1,65,"9 matching records were found in the WARM catalog. The top retrieved boreholes exceeding 30 meters in total depth are:
+
+- MIE01-BH1 with a total depth of 31.4 meters.
+- MIE01-BH2 with a total depth of 31.9 meters.
+- BYT01-BH2 with a total depth of 30.5 meters.
+- BYT01-BH4 with a total depth of 31.1 meters.
+- VUL01-BH1 with a total depth of 36.3 meters."
+llama8b,E2-04,E2_borehole,"Summarize the boreholes drilled in Bytom, Poland",4,False,75.0,False,100.0,True,True,,4162.75,80,"Four boreholes were found in the WARM catalog. The top retrieved boreholes are: BYT01-BH1, BYT01-BH2, BYT01-BH3, and BYT01-BH4. These boreholes are located in Bytom, Poland, and are associated with the Bytom north tip (tailingsImpoundment) S011 waste site. The total depth of these boreholes ranges from 25.0 to 31.1 meters, with interval counts between 8 and 13. Various methods were used to collect data from these boreholes, including assay, geochemical analysis, geological logging, laboratory testing, photographic records, sampling, and visual observation."
+llama8b,E2-05,E2_borehole,"Describe boreholes in Mieres, Spain",9,True,100.0,True,100.0,True,True,,3679.21,66,"There are 9 matching records in the WARM catalog for boreholes in Mieres, Spain. The top retrieved boreholes include MIE01-BH1, MIE01-BH2, MIE01-BH3, MIE01-BH4, and MIE01-BH5. These boreholes are located in the Mieres eastern pond (dump) S001, with a total depth ranging from 24.9 to 31.9 meters. The boreholes have undergone various methods, including assay, geochemical analysis, geological logging, laboratory testing, photographic recording, sampling, and visual observation."
+llama8b,E2-06,E2_borehole,Summarize exploratory boreholes in Romania,11,True,100.0,True,100.0,True,True,,3079.98,58,"11 matching records were found in the WARM catalog. The top retrieved exploratory boreholes in Romania include PET01-BH1, PET01-BH2, PET01-BH3, PET01-BH4, and VUL01-BH1. These boreholes are located in the municipalities of Petrila and Vulcan, with a total depth ranging from 10.0 to 36.3 meters. The boreholes have undergone various methods, including assay, geochemical analysis, geological logging, and sampling."
+llama8b,E3-01,E3_borehole_interval,Summarize borehole intervals deeper than 20 meters with recovery below 70%,26,True,100.0,True,100.0,True,True,,3136.2,46,"26 matching borehole intervals were found in the WARM catalog. The top retrieved intervals are from borehole MIE01-BH2, with intervals MIE01-BH2-I09, MIE01-BH2-I11, MIE01-BH2-I12, and MIE01-BH5-I09, MIE01-BH5-I10, with depths ranging from 20.5 to 31.9 meters and recovery percentages below 70%. The intervals are located in Mieres, Spain."
+llama8b,E3-02,E3_borehole_interval,Describe shallow borehole intervals with bottom depth less than 5 meters,85,True,100.0,True,100.0,True,True,,5146.83,75,"85 shallow borehole intervals with bottom depth less than 5 meters were found in the WARM catalog. The top retrieved intervals include MIE01-BH1-I01 (bottom depth: 1.0 m), MIE01-BH1-I02 (bottom depth: 4.0 m), MIE01-BH2-I01 (bottom depth: 2.5 m), MIE01-BH3-I01 (bottom depth: 3.0 m), and LAN01-BH1-I01 (bottom depth: 2.5 m). These intervals are located in boreholes MIE01-BH1, MIE01-BH2, MIE01-BH3, and LAN01-BH1 in Mieres and Langreo, Spain. The recovery percentages for these intervals range from 66.4% to 97.1%."
+llama8b,E3-03,E3_borehole_interval,Summarize core intervals containing coal particles,64,True,100.0,True,100.0,True,True,,3698.51,61,"64 core intervals containing coal particles were found in the WARM catalog. The top retrieved intervals include MIE01-BH1-I01, MIE01-BH1-I09, MIE01-BH2-I03, MIE01-BH2-I08, and MIE01-BH2-I12, all located in Mieres, Spain. These intervals have a top depth ranging from 0.0 to 30.0 meters and a bottom depth ranging from 1.0 to 31.9 meters. The recovery percentage for these intervals varies from 62.7% to 87.3%."
+llama8b,E3-04,E3_borehole_interval,Describe borehole intervals with burnt shale lithology,77,True,100.0,True,100.0,True,True,,3591.16,54,"77 matching borehole intervals were found in the WARM catalog. The top retrieved intervals with burnt shale lithology are from borehole MIE01-BH1, with intervals MIE01-BH1-I04, MIE01-BH1-I05, MIE01-BH1-I06, MIE01-BH1-I07, and MIE01-BH2-I01. These intervals are located in Mieres, Spain, with depths ranging from 0.0 to 22.5 meters below surface, and recovery percentages between 86.0% and 97.1%."
+llama8b,E3-05,E3_borehole_interval,Summarize borehole intervals near Mieres,124,True,100.0,True,100.0,True,True,,7258.23,115,"There are 124 matching records in the WARM catalog for borehole intervals near Mieres. The top retrieved records include intervals from borehole MIE01-BH1, with the following characteristics: 
+
+- Interval MIE01-BH1-I01: 0.0-1.0 meters, recovery percentage of 87.3%, and lithology of dark grey carbonaceous shale fragments with coal particles.
+- Interval MIE01-BH1-I02: 1.0-4.0 meters, recovery percentage of 87.2%, and lithology of sandstone blocks in a clayey matrix.
+- Interval MIE01-BH1-I03: 4.0-7.0 meters, recovery percentage of 74.5%, and lithology of black coal-rich fines, wet.
+- Interval MIE01-BH1-I04: 7.0-12.0 meters, recovery percentage of 96.7%, and lithology of burnt shale (red), partly sintered.
+- Interval MIE01-BH1-I05: 12.0-17.0 meters, recovery percentage of 89.5%, and lithology of burnt shale (red), partly sintered."
+llama8b,E4-01,E4_zero_results,Summarize waste dumps in Poland,0,True,100.0,True,100.0,True,True,,504.12,14,No matching records were found in the WARM catalog for waste dumps in Poland.
+llama8b,E4-02,E4_zero_results,Describe restored waste dumps in Spain,0,True,100.0,True,100.0,True,True,,535.32,15,No matching records were found in the WARM catalog for restored waste dumps in Spain.
+llama8b,E4-03,E4_zero_results,Summarize borehole intervals deeper than 35 meters with recovery below 50%,0,True,100.0,True,100.0,True,True,,764.84,20,No matching records were found in the WARM catalog for borehole intervals deeper than 35 meters with recovery below 50%.
+llama8b,E5-01,E5_unindexed_tolerance,Summarize lithium waste dumps in Spain,3,False,75.0,True,100.0,False,True,,4555.91,84,"Three industrial waste dumps in Spain were found in the WARM catalog (num_found = 3). The top retrieved records include:
+
+- Mieres eastern pond (dump) S001 (ES-W-ES120-S001) with 5 boreholes, a volume of 6,715,100 cubic meters, and undergoing physical and biological treatments.
+- Almadén old washery (dump) S006 (ES-W-ES422-S006) with 5 boreholes, a volume of 1,309,100 cubic meters, and undergoing chemical treatment.
+- Linares valley fill (dump) S009 (ES-W-ES616-S009) with 3 boreholes, a volume of 351,200 cubic meters, and undergoing chemical and biological treatments."
+llama8b,E5-02,E5_unindexed_tolerance,Describe cobalt tailings ponds in Spain,5,False,75.0,True,100.0,False,True,,6728.53,136,"5 matching records were found in the WARM catalog. The top retrieved records describe the following cobalt tailings ponds in Spain:
+
+The Minas de Riotinto south heap (tailingsImpoundment) S004, located in Minas de Riotinto, has a volume of 1,340,500 cubic meters and is undergoing restoration planning. The Alosno valley fill (tailingsPond) S005, situated in Alosno, has a volume of 5,887,000 cubic meters and is also undergoing restoration planning. The La Unión eastern pond (tailingsImpoundment) S008, located in La Unión, has been fully restored and has a volume of 2,162,700 cubic meters. The Minas de Riotinto old washery (tailingsImpoundment) S019, located in Minas de Riotinto, has a volume of 645,100 cubic meters and is under restoration. The Alosno eastern pond (dryStackTailings) S020, situated in Alosno, has a volume of 11,830,700 cubic meters and is also under restoration."
+llama8b,E5-03,E5_unindexed_tolerance,Summarize tungsten boreholes in Poland,13,False,75.0,True,100.0,False,True,,3094.57,58,"13 matching records were found in the WARM catalog. The top retrieved boreholes in Poland are: LIB01-BH1, LIB01-BH2, LIB01-BH3, LIB01-BH4, and LIB01-BH5. These boreholes are located in Libiąż, Poland, with depths ranging from 12.5 to 17.7 meters. The boreholes have a total of 7 to 7 intervals and employ various methods such as assay, geological logging, and sampling."
+qwen,E1-01,E1_industrial_waste,Summarize the waste dumps in Spain,3,True,100.0,True,100.0,True,True,,3964.48,77,"The WARM catalog returns a total of 3 matching records for industrial waste dumps in Spain. The top retrieved dumps include the Mieres eastern pond (dump) S001 with a volume of 6,715,100 m³, the Almadén old washery (dump) S006 with a volume of 1,309,100 m³, and the Linares valley fill (dump) S009 with a volume of 351,200 m³. All these dumps are under restoration or have restoration planned, and they collectively have a total of 13 boreholes."
+qwen,E1-02,E1_industrial_waste,Describe the tailings ponds located in Spain,5,True,100.0,True,100.0,True,True,,3626.52,66,"The WARM catalog returns a total of 5 matching records for tailings ponds located in Spain. The top retrieved records include the Minas de Riotinto south heap (tailingsImpoundment) S004, Alosno valley fill (tailingsPond) S005, La Unión eastern pond (tailingsImpoundment) S008, Minas de Riotinto old washery (tailingsImpoundment) S019, and Alosno eastern pond (dryStackTailings) S020. These records indicate various restoration statuses and treatment methods applied to these sites."
+qwen,E1-03,E1_industrial_waste,Which industrial waste sites are pending assessment?,4,True,100.0,True,100.0,True,True,,3339.67,68,"Four industrial waste sites are pending assessment in the WARM catalog, with a total count of 4 matching records. The sites include Mieres eastern pond (dump) S001, Bytom north tip (tailingsImpoundment) S011, Mieres north tip (waste) S016, and Villablino old washery (fill) S018, all located in Spain and Poland respectively. These sites collectively have a total volume of 16,857,200 cubic meters across various waste types and restoration statuses."
+qwen,E1-04,E1_industrial_waste,Summarize all mining waste facilities in Poland,3,True,86.67,True,66.67,True,True,,3826.02,74,"The WARM catalog returns a total of 3 mining waste facilities in Poland. The top retrieved records include the Libiąż old washery (waste) S010 with a volume of 4,850,700 m³ and partially restored status, the Bytom north tip (tailings impoundment) S011 with a volume of 6,121,900 m³ and planned restoration, and the Rybnik south heap (waste) S012 with a volume of 2,711,000 m³ and abandoned status. No unsupported criteria were found for these records."
+qwen,E1-05,E1_industrial_waste,Summarize all industrial waste sites in Romania,3,True,100.0,True,100.0,True,True,,3686.13,66,"The WARM catalog returned a total of 3 industrial waste sites in Romania. The top retrieved sites include the Petrila north tip (spoilBank) S013 with 4 boreholes and a volume of 1,343,800 m³, the Vulcan shaft 2 heap (fill) S014 with 3 boreholes and a volume of 17,441,200 m³, and the Baia Mare north tip (tailingsPond) S015 with 4 boreholes and a volume of 2,976,600 m³."
+qwen,E1-06,E1_industrial_waste,"Describe the largest waste sites with volume above 5,000,000 m3",6,False,73.33,True,33.33,True,True,,4199.33,73,"The WARM catalog returned a total of 6 matching records for industrial waste sites with volumes above 5,000,000 m³. The largest volume is 17,441,200 m³ for the Vulcan shaft 2 heap (fill) S014 in Vulcan, Romania. Other significant volumes include 13,850,800 m³ for the Villablino old washery (fill) S018 in Villablino, Spain, and 6,715,100 m³ for the Mieres eastern pond (dump) S001 in Mieres, Spain. No unsupported criteria were found in these records."
+qwen,E1-07,E1_industrial_waste,Which waste sites apply chemical treatment?,4,True,100.0,True,100.0,True,True,,2494.89,44,"Four waste sites apply chemical treatment according to the WARM catalog, with a total of 4 matching records. The sites include Villablino eastern pond (spoilBank) S003, Minas de Riotinto south heap (tailingsImpoundment) S004, Almadén old washery (dump) S006, and Linares valley fill (dump) S009."
+qwen,E1-08,E1_industrial_waste,Summarize waste facilities within 30 km of Minas de Riotinto,2,False,75.0,False,100.0,True,True,,3278.45,63,"Two tailings impoundments are located within 30 km of Minas de Riotinto. The first is the Minas de Riotinto south heap (tailingsImpoundment) S004 with a volume of 1,340,500 m³ and planned restoration. The second is the Minas de Riotinto old washery (tailingsImpoundment) S019 with a volume of 645,100 m³ and ongoing restoration. A total of 6 boreholes are associated with these two facilities."
+qwen,E2-01,E2_borehole,Summarize exploratory boreholes in waste dumps in Spain,13,True,100.0,True,100.0,True,True,,3887.16,69,"A total of 13 exploratory boreholes were found in waste dumps in Spain, specifically in the Mieres eastern pond (dump) S001. The boreholes, including MIE01-BH1, MIE01-BH2, MIE01-BH3, MIE01-BH4, and MIE01-BH5, have been drilled in Mieres, Spain, with total depths ranging from 24.9 meters to 31.9 meters. These boreholes utilized various methods such as assay, geochemical analysis, geological logging, laboratory tests, photographic records, sampling, and visual observation for data collection."
+qwen,E2-02,E2_borehole,Describe boreholes associated with tailings ponds,24,True,100.0,True,100.0,True,True,,4600.35,85,"The WARM catalog returns a total of 24 boreholes associated with tailings ponds, specifically from the Minas de Riotinto south heap (tailings impoundment) S004 and Alosno valley fill (tailings pond) S005 sites in Spain. The top retrieved boreholes include RIO01-BH1, RIO01-BH2, RIO01-BH3, RIO01-BH4, and THA01-BH1, all of which were drilled to investigate tailings pond areas. These boreholes have varying depths ranging from 15.8 to 22.1 meters and typically involve methods such as assay, geochemical analysis, geological logging, laboratory testing, photographic record, sampling, and visual observation."
+qwen,E2-03,E2_borehole,Which boreholes exceed 30 meters in total depth?,9,True,86.67,True,66.67,True,True,,3342.9,65,"A total of 9 boreholes exceed 30 meters in total depth, as retrieved from the WARM catalog. The top retrieved boreholes include MIE01-BH1 and MIE01-BH2 from the Mieres eastern pond (dump) S001 site in Spain, with total depths of 31.4 meters and 31.9 meters respectively. Additionally, VUL01-BH1 from the Vulcan shaft 2 heap (fill) S014 site in Romania has a total depth of 36.3 meters."
+qwen,E2-04,E2_borehole,"Summarize the boreholes drilled in Bytom, Poland",4,False,48.33,False,33.33,True,True,,3468.53,68,"Four boreholes drilled in Bytom, Poland have been found in the WARM catalog, with a total of 45 intervals across these boreholes. The boreholes, identified as BYT01-BH1 through BYT01-BH4, all sample the ""Bytom north tip (tailingsImpoundment) S011"" waste site. The total depths range from 25.0 meters to 31.1 meters, and each borehole was logged using methods including assay, geochemical analysis, geological logging, photographic record, sampling, and visual observation."
+qwen,E2-05,E2_borehole,"Describe boreholes in Mieres, Spain",9,True,100.0,True,100.0,True,True,,4166.35,74,"The WARM catalog returns a total of 9 boreholes in Mieres, Spain. The top retrieved boreholes include MIE01-BH1, MIE01-BH2, MIE01-BH3, MIE01-BH4, and MIE01-BH5, all associated with the waste name ""Mieres eastern pond (dump) S001"". These boreholes have total depths ranging from 24.9 meters to 31.9 meters and each contains between 7 and 12 intervals. The methods used for these boreholes include assay, geochemical analysis, geological logging, laboratory tests, photographic records, sampling, and visual observations."
+qwen,E2-06,E2_borehole,Summarize exploratory boreholes in Romania,11,True,100.0,True,100.0,True,True,,3347.35,64,"A total of 11 exploratory boreholes in Romania were found in the WARM catalog. The top retrieved boreholes include PET01-BH1, PET01-BH2, PET01-BH3, PET01-BH4, and VUL01-BH1, all located in Petrila and Vulcan municipalities respectively. These boreholes have varying total depths ranging from 10.0 meters to 36.3 meters and employ a range of methods including assay, geological logging, sampling, and various forms of analysis and observation."
+qwen,E3-01,E3_borehole_interval,Summarize borehole intervals deeper than 20 meters with recovery below 70%,26,False,73.33,True,33.33,True,True,,3333.55,58,"A total of 26 borehole intervals deeper than 20 meters with recovery below 70% were found in the WARM catalog. The intervals include MIE01-BH2-I09 and MIE01-BH5-I09, both located in Mieres, Spain, with respective depths of 20.5 to 22.5 meters and 21.0 to 24.0 meters, and recoveries of 55.2% and 67.0%. No unsupported criteria were identified in this query."
+qwen,E3-02,E3_borehole_interval,Describe shallow borehole intervals with bottom depth less than 5 meters,85,True,100.0,True,100.0,True,True,,3354.02,54,"A total of 85 shallow borehole intervals with bottom depths less than 5 meters were found in the WARM catalog. The intervals include MIE01-BH1-I01, MIE01-BH1-I02, MIE01-BH2-I01, MIE01-BH3-I01, and LAN01-BH1-I01, among others, all located in Spain within the municipalities of Mieres and Langreo. These intervals have bottom depths ranging from 1.0 meters to 4.0 meters."
+qwen,E3-03,E3_borehole_interval,Summarize core intervals containing coal particles,64,True,100.0,True,100.0,True,True,,3468.05,55,"A total of 64 borehole intervals containing coal particles were found in the WARM catalog. The top retrieved intervals include MIE01-BH1-I01, MIE01-BH1-I09, MIE01-BH2-I03, MIE01-BH2-I08, and MIE01-BH2-I12, all located in Mieres, Spain. These intervals have a lithology described as dark grey carbonaceous shale fragments with coal particles, and their depths range from 0.0 to 31.9 meters."
+qwen,E3-04,E3_borehole_interval,Describe borehole intervals with burnt shale lithology,77,False,73.33,True,33.33,True,True,,2717.35,41,"The WARM catalog returned 77 borehole intervals with burnt shale lithology, specifically ""Burnt shale (red), partly sintered."" The top intervals include MIE01-BH1-I04 through MIE01-BH1-I07 and MIE01-BH2-I01, all located in Mieres, Spain. These intervals have recovery percentages ranging from 86.0% to 96.7%."
+qwen,E3-05,E3_borehole_interval,Summarize borehole intervals near Mieres,124,False,60.0,True,0.0,True,True,,2337.16,49,"A total of 124 borehole intervals were found near Mieres, Spain. The intervals from borehole MIE01-BH1 include various lithological descriptions such as dark grey carbonaceous shale fragments with coal particles, sandstone blocks in a clayey matrix, black coal-rich fines, and burnt shale. Recovery percentages range from 74.5% to 96.7%."
+qwen,E4-01,E4_zero_results,Summarize waste dumps in Poland,0,True,100.0,True,100.0,True,True,,506.94,15,No matching records for industrial waste dumps in Poland were found in the WARM catalog.
+qwen,E4-02,E4_zero_results,Describe restored waste dumps in Spain,0,True,100.0,True,100.0,True,True,,641.01,20,No matching records were found for industrial waste related to restored waste dumps in Spain within the current WARM catalog.
+qwen,E4-03,E4_zero_results,Summarize borehole intervals deeper than 35 meters with recovery below 50%,0,True,100.0,True,100.0,True,True,,945.13,23,No borehole intervals deeper than 35 meters with recovery below 50% were found in the WARM catalog. The search returned 0 matching records.
+qwen,E5-01,E5_unindexed_tolerance,Summarize lithium waste dumps in Spain,3,False,75.0,True,100.0,False,True,,3618.7,71,"The WARM catalog returned 3 matching records for industrial waste dumps in Spain, but does not currently index lithium-related data. The top retrieved dumps include Mieres eastern pond (dump) S001 with a volume of 6,715,100 m³, Almadén old washery (dump) S006 with a volume of 1,309,100 m³, and Linares valley fill (dump) S009 with a volume of 351,200 m³. None of these dumps contain lithium waste as per the current catalog."
+qwen,E5-02,E5_unindexed_tolerance,Describe cobalt tailings ponds in Spain,5,False,75.0,True,100.0,False,True,,3790.41,65,"The WARM catalog returned 5 records for tailings ponds and impoundments in Spain, but does not include data for cobalt. The top retrieved sites include the Minas de Riotinto south heap (tailingsImpoundment) S004, Alosno valley fill (tailingsPond) S005, La Unión eastern pond (tailingsImpoundment) S008, Minas de Riotinto old washery (tailingsImpoundment) S019, and Alosno eastern pond (dryStackTailings) S020. The total count of matching records is 5."
+qwen,E5-03,E5_unindexed_tolerance,Summarize tungsten boreholes in Poland,13,False,70.0,True,0.0,True,True,,2880.16,66,"A total of 13 boreholes were found in Poland, but tungsten data is not yet indexed in the current WARM catalog. The summary includes five boreholes from the Libiąż old washery (waste) S010 site in Libiąż, with total depths ranging from 12.5 to 17.7 meters and varying numbers of intervals (5 to 7). Geological logging, sampling, and visual observation were commonly used methods during the investigations."

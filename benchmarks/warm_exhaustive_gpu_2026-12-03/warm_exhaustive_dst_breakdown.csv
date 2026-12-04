@@ -1,0 +1,25 @@
+model,display_name,dst_category,total_units,slot_macro_precision_pct,slot_macro_recall_pct,slot_macro_f1_pct,exact_count_pct,exact_fq_pct,dst_action_accuracy_pct,full_pass_pct,latency_p50_ms
+mock,Deterministic Baseline (Mock),search,20,100.0,98.33,99.0,100.0,95.0,100.0,95.0,4.3
+mock,Deterministic Baseline (Mock),expand,25,97.4,93.73,94.9,84.0,80.0,100.0,80.0,4.29
+mock,Deterministic Baseline (Mock),refine,39,94.02,92.39,93.07,87.18,84.62,97.44,84.62,5.89
+mock,Deterministic Baseline (Mock),remove,25,93.0,95.0,93.77,88.0,84.0,100.0,84.0,4.14
+mock,Deterministic Baseline (Mock),map_inherit_override,26,93.59,100.0,95.9,84.62,84.62,100.0,84.62,4.27
+mock,Deterministic Baseline (Mock),reset,15,100.0,100.0,100.0,100.0,100.0,100.0,100.0,0.0
+mistral,Mistral 7B Instruct v0.2,search,20,95.0,97.5,95.83,90.0,90.0,100.0,90.0,3672.57
+mistral,Mistral 7B Instruct v0.2,expand,25,94.07,87.87,89.84,64.0,60.0,100.0,60.0,6051.95
+mistral,Mistral 7B Instruct v0.2,refine,39,92.52,88.16,89.72,64.1,61.54,92.31,61.54,5867.69
+mistral,Mistral 7B Instruct v0.2,remove,25,89.67,84.0,86.07,60.0,56.0,100.0,56.0,5658.07
+mistral,Mistral 7B Instruct v0.2,map_inherit_override,26,88.46,94.23,90.66,73.08,69.23,76.92,69.23,5572.7
+mistral,Mistral 7B Instruct v0.2,reset,15,100.0,100.0,100.0,100.0,100.0,100.0,100.0,0.0
+llama8b,Meta Llama 3.1 8B Instruct,search,20,100.0,95.0,95.0,95.0,95.0,100.0,95.0,2979.57
+llama8b,Meta Llama 3.1 8B Instruct,expand,25,91.29,69.47,77.79,12.0,8.0,100.0,8.0,8632.69
+llama8b,Meta Llama 3.1 8B Instruct,refine,39,90.78,76.2,81.48,43.59,38.46,97.44,38.46,8647.32
+llama8b,Meta Llama 3.1 8B Instruct,remove,25,90.71,78.33,82.1,48.0,40.0,100.0,40.0,3698.82
+llama8b,Meta Llama 3.1 8B Instruct,map_inherit_override,26,85.58,92.31,88.08,69.23,69.23,76.92,69.23,5150.27
+llama8b,Meta Llama 3.1 8B Instruct,reset,15,100.0,100.0,100.0,100.0,100.0,100.0,100.0,0.0
+qwen,Qwen 2.5 7B Instruct,search,20,100.0,98.33,99.0,100.0,95.0,100.0,95.0,2801.7
+qwen,Qwen 2.5 7B Instruct,expand,25,91.3,96.67,92.13,80.0,76.0,100.0,76.0,2863.33
+qwen,Qwen 2.5 7B Instruct,refine,39,90.1,93.33,90.54,82.05,64.1,100.0,64.1,3170.34
+qwen,Qwen 2.5 7B Instruct,remove,25,85.41,94.0,87.34,76.0,68.0,96.0,68.0,3141.16
+qwen,Qwen 2.5 7B Instruct,map_inherit_override,26,85.64,100.0,90.02,69.23,69.23,46.15,69.23,2789.65
+qwen,Qwen 2.5 7B Instruct,reset,15,100.0,100.0,100.0,100.0,100.0,100.0,100.0,0.0
